@@ -76,8 +76,8 @@ that act in a launch's first minutes; it is too late for bots that buy in the cr
 |---|---|---|
 | No key | about 1 a second | 10 minutes late (`/feed/demo`) |
 | Free trial (3 days) | 1 a second | live |
-| API ($39 / 30 days) | up to 2 a second | live |
-| Business ($149 / 30 days) | up to 5 a second | live, and you may pass the data on |
+| API ($39 / 30 days, or $399 a year) | up to 2 a second | live |
+| Business ($199 / 30 days, or $1,999 a year) | up to 5 a second | live, and you may pass the data on |
 
 ## Also
 
