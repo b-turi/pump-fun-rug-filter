@@ -67,7 +67,7 @@ The token card also has `holders`, `split`, `moved`, `top10`, `serial`, `copycat
 
 ## Timing
 
-The live feed sends a new launch about 6 seconds after it is created, then each alarm as it turns on. That suits bots
+The live feed sends a new launch 2 to 3 seconds after it is created, then each alarm as it turns on. That suits bots
 that act in a launch's first minutes; it is too late for bots that buy in the creation block itself.
 
 ## Limits
