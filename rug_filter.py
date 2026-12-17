@@ -1,7 +1,7 @@
 """Pump.fun rug filter: tells your trading bot which new launches to skip, from NoviCheck's on-chain alarms.
 
-It never says "buy". It says which on-chain facts a launch has (wallets bundled at creation, wallets under one owner,
-a big dev buy, volume bots, the creator selling...), and whether any of them is on your skip list.
+It never says "buy". It says which on-chain facts a launch has (many wallets under one control, wallets bundled at
+creation, a big dev buy, volume bots, the creator selling and more), and whether any of them is on your skip list.
 
     from rug_filter import RugFilter
     f = RugFilter()                       # free: one token at a time, about 1 a second

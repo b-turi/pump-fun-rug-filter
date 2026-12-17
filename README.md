@@ -1,8 +1,8 @@
 # Pump.fun rug filter for trading bots
 
 A small Python module that tells your Pump.fun bot **which new launches to skip**, from on-chain alarms:
-wallets that bought in the creation block (bundles), wallets under one owner, a big dev buy, a launch priced by its
-own money, volume bots and the creator selling. It never says "buy": it only removes launches with the facts you
+many wallets under one control, wallets that bought in the creation block (bundles), a big dev buy, a launch priced by
+its own money, volume bots, the creator selling and more. It never says "buy": it only removes launches with the facts you
 choose, and your own rules decide the rest.
 
 The alarms come from the [NoviCheck API](https://novicheck.com/api), read from the chain on every Pump.fun launch.
