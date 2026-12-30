@@ -1,6 +1,6 @@
 """Where the filter goes in a trading bot: before the bot acts on a new launch. This example only prints; it never trades.
 
-    NOVICHECK_KEY=... python example_bot.py     # live: every new launch, skipped or passed to your own rules
+    LIVE=1 NOVICHECK_KEY=... python example_bot.py     # a paid key or the trial, live: every new launch, skipped or passed to your own rules
 """
 import os
 
@@ -14,7 +14,7 @@ def your_own_rules(token, event):
     print("to your rules:", event.get("symbol") or token[:6], token)
 
 
-if f.key:
+if os.environ.get("LIVE"):
     for token, ids, event in f.watch():
         if event["type"] != "launch":
             continue                      # a later alarm on a token you already saw: f.skip_now(token) is now True
@@ -23,7 +23,7 @@ if f.key:
         else:
             your_own_rules(token, event)
 else:
-    # without a key: check the tokens your bot finds itself, one a second
+    # without the live feed: check the tokens your bot finds itself, one a second
     for token in ["PASTE_A_PUMP_FUN_MINT"]:
         skip, why = f.should_skip(token)
         print("skip:" if skip else "to your rules:", token, why)

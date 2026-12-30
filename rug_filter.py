@@ -43,7 +43,7 @@ class RugFilter:
 
     # --- one token ------------------------------------------------------------------------------------------------
     def alarms(self, mint):
-        """The token's alarms now: [{"id", "level", "label"}]. Without a key, calls are spaced 1 second apart."""
+        """The token's alarms now: [{"id", "level", "label"}]. Needs a key (NOVICHECK_KEY; a free one works)."""
         for attempt in range(3):
             if not self.key:
                 wait = 1.05 - (time.time() - self._last)

@@ -11,14 +11,17 @@ The alarms come from the [NoviCheck API](https://novicheck.com/api), read from t
 
 ```sh
 pip install requests
-python rug_filter.py PASTE_A_PUMP_FUN_MINT        # free, no key
+NOVICHECK_KEY=nc_... python rug_filter.py PASTE_A_PUMP_FUN_MINT        # a free key works
 ```
+
+From 1 January 2027, 00:00 UTC, every call needs a key. A free one takes 10 seconds: send `/freekey` to
+[@novicheckRadarBot](https://t.me/novicheckRadarBot?start=freekey) on Telegram.
 
 ```
 SKIP: 6 wallets bought at creation; A known volume bot trades it
 ```
 
-Every new launch, live (needs a key; a **free 3-day key** is on [novicheck.com/api](https://novicheck.com/api), no card, no account):
+Every new launch, live (needs a paid key; to try it, a **free 3-day key** is on [novicheck.com/api](https://novicheck.com/api), no card, no account):
 
 ```sh
 NOVICHECK_KEY=nc_... python rug_filter.py --watch
@@ -74,7 +77,7 @@ that act in a launch's first minutes; it is too late for bots that buy in the cr
 
 | | Token checks | Live feed |
 |---|---|---|
-| No key | about 1 a second | 10 minutes late (`/feed/demo`) |
+| Free key | 100 a day, up to 1 a second | 10 minutes late (`/feed/demo`) |
 | Free trial (3 days) | 1 a second | live |
 | API ($39 / 30 days, or $399 a year) | up to 2 a second | live |
 | Business ($199 / 30 days, or $1,999 a year) | up to 5 a second | live, and you may pass the data on |
